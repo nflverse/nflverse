@@ -22,7 +22,7 @@ navbar:
   bg: dark
   structure:
     left:  [home, intro, reference, news, articles]
-    right: [search, discord, github, more]
+    right: [search, discord, github, nflverse]
   components:
     discord:
       icon: "fab fa-discord fa-lg"
@@ -30,30 +30,9 @@ navbar:
     reference:
       text: "Functions"
       href: reference/index.html
-    more:
-      text: "Packages & More"
-      menu:
-        - text: "nflverse Packages"
-        - text: nflfastR
-          href: https://www.nflfastr.com
-        - text: nflseedR
-          href: https://nflseedr.com
-        - text: nfl4th
-          href: https://www.nfl4th.com
-        - text: nflreadr
-          href: https://nflreadr.nflverse.com/
-        - text: nflplotR
-          href: https://nflplotr.nflverse.com/
-        - text: "Open Source Football"
-          href: https://www.opensourcefootball.com
-        - text: "nflverse Data"
-        - text: nflverse GitHub
-          href: https://github.com/nflverse
-        - text: espnscrapeR Package
-          href: https://jthomasmock.github.io/espnscrapeR/
-        - text: ffverse
-        - text: "ffverse.com"
-          href: https://www.ffverse.com
+    nflverse:
+      text: "nflverse"
+      href: https://nflverse.com
 
 template:
   bootstrap: 5
